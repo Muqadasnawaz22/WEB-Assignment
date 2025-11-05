@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Muqadas Nawaz | DevOps Engineer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+    <nav>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#certifications">Certifications</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <!-- HERO -->
+    <header>
+        <h1>Muqadas Nawaz</h1>
+        <p>Software Engineer | DevOps Engineer</p>
+        <a href="#contact">Get in Touch</a>
+    </header>
+
+    <!-- ABOUT -->
+    <section id="about">
+        <h2>About Me</h2>
+        <p>
+            I’m <strong>Muqadas Nawaz</strong>, a dedicated <strong>DevOps Engineer</strong> who believes that technology is not just about writing code — it’s about creating reliable systems that empower innovation. My goal is to bridge the gap between
+            development and operations by designing solutions that make processes faster, smoother, and more scalable.
+        </p>
+
+        <p>
+            Throughout my journey in software engineering, I’ve developed a deep interest in automation, cloud computing, and continuous integration/continuous deployment (CI/CD). I enjoy working with tools that simplify complexity, enhance collaboration, and ensure
+            that every deployment runs seamlessly from start to finish.
+        </p>
+
+        <p>
+            I’m constantly learning and exploring emerging technologies to stay aligned with modern industry practices. My approach combines technical efficiency with teamwork and adaptability, ensuring that every project I work on adds value, reliability, and innovation.
+        </p>
+
+        <h3>Skills</h3>
+        <div class="skills">
+            <div class="skill">Python
+                <div class="skill-bar">
+                    <div class="skill-fill" style="width:90%;"></div>
+                </div>
+            </div>
+            <div class="skill">DevOps / CI-CD
+                <div class="skill-bar">
+                    <div class="skill-fill" style="width:85%;"></div>
+                </div>
+            </div>
+            <div class="skill">SQL
+                <div class="skill-bar">
+                    <div class="skill-fill" style="width:85%;"></div>
+                </div>
+            </div>
+            <div class="skill">Git & GitHub
+                <div class="skill-bar">
+                    <div class="skill-fill" style="width:90%;"></div>
+                </div>
+            </div>
+            <div class="skill">Docker / Cloud
+                <div class="skill-bar">
+                    <div class="skill-fill" style="width:80%;"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects">
+        <h2>Projects</h2>
+        <div class="projects">
+            <div class="project">
+                <img src="poetry.png" alt="Urdu Poetry App">
+                <div class="content">
+                    <h3>Urdu Poetry App</h3>
+                    <p>Python + Tkinter app displaying Urdu poetry from Excel.</p>
+                    <a href="#">View Project</a>
+                </div>
+            </div>
+            <div class="project">
+                <img src="book.jpg" alt="Digital Marketing Web App">
+                <div class="content">
+                    <h3>Digital Marketing Web App</h3>
+                    <p>Web app for managing marketing campaigns and analytics.</p>
+                    <a href="#">View Project</a>
+                </div>
+            </div>
+            <div class="project">
+                <img src="game.png" alt="MazeRunner 2D Game">
+                <div class="content">
+                    <h3>MazeRunner 2D Game</h3>
+                    <p>2D maze game prototype designed on Figma.</p>
+                    <a href="#">View Project</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CERTIFICATIONS -->
+    <section id="certifications">
+        <h2>Certifications & Achievements</h2>
+        <div class="certifications">
+            <div class="cert">
+                <img src="certificate2.png" alt="Digital Marketing Certificate">
+                <p>Digital Marketing Certificate</p>
+            </div>
+            <div class="cert">
+                <img src="certificate.jpg" alt="Faiz Mela Certificate">
+                <p>Volunteering in Faiz Mela 2024</p>
+            </div>
+            <div class="cert">
+                <img src="certificate0.jpeg" alt="Youth Ambassador Certificate">
+                <p>Youth Ambassador - Arts Council Karachi</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact">
+        <h2>Contact Me</h2>
+        <p>Email: <a href="mailto:muqadasnawazkeerio@gmail.com">muqadasnawazkeerio@gmail.com</a></p>
+        <p>LinkedIn: <a href="https://linkedin.com/in/muqadas-nawaz-734ab2308/" target="_blank">linkedin.com/in/muqadas-nawaz-734ab2308/</a></p>
+        <p>GitHub: <a href="https://github.com/Muqadasnawaz22/Web-Engineering" target="_blank">github.com/Muqadasnawaz22/Web-Engineering</a></p>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>&copy; 2025 Muqadas Nawaz | All Rights Reserved</p>
+    </footer>
+
+    <!-- JS for fade-in scroll effect -->
+    <script>
+        const sections = document.querySelectorAll('section');
+        window.addEventListener('scroll', () => {
+            sections.forEach(section => {
+                const rect = section.getBoundingClientRect();
+                if (rect.top < window.innerHeight - 100) {
+                    section.style.opacity = 1;
+                    section.style.transform = 'translateY(0)';
+                }
+            });
+        });
+    </script>
+
+</body>
+
+</html>
